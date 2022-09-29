@@ -52,6 +52,7 @@ SSW4 => SYSTEM SECURITY CHECKING
 3. Delete :USERS before login. Enter ctrl-p to get console attention (! prompt):
 
 ctrl-p
+```
 !GJOB PCL
 
 17:             PCL HERE
@@ -61,11 +62,14 @@ DEL :USERS
 20:25
 17:             .. 1 FILES DELETED, 3 GRANULES
 END
+```
 
 4. Enable user logon
 
-CTRL-p
+ctrl-p
+```
 !ON 107
+```
 
 5. Logon
 
