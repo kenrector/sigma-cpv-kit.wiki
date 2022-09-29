@@ -2,12 +2,13 @@ This page explains how to install and run Sigma CP-V on simh using [WSL](https:/
 
 # Initial Build/Tape Boot
 
-1. Build simh for sigma
+1. Build simh for sigma. You will need a sigma.ini configuration file available [here](https://github.com/kenrector/sigma-cpv-kit/blob/main/sigma.ini).
 
 ```
 $ git clone https://github.com/simh/simh.git
 $ cd simh
 $ make sigma
+$ cp <Downloads>/sigma.ini .
 ```
 
 2. Boot from tape
@@ -75,7 +76,7 @@ ctrl-p
 
 5. Logon
 
-[Putty](https://www.putty.org/) can be used as a telnet client for user logon. Connect to localhost port 4000. Do not connect to line 0. If connection is made to line 0, duplicate the connection to connect to a different line.
+[Putty](https://www.putty.org/) can be used as a telnet client for user logon. Connect to localhost port 2021. Do not connect to line 0. If connection is made to line 0, duplicate the connection to connect to a different line.
 
 Send break to get LOGON attention. Right-click | Special Command | Break
 
@@ -98,7 +99,9 @@ C: ERROR CODE = 03
 C: OFF 21:39
 
                THAT'S ALL FOLKS!!!
-
+```
+ctrl-e
+```
 Simulation stopped, PC: 00008 (BDR,0 8)
 sim> exit
 Goodbye
@@ -106,7 +109,7 @@ Goodbye
 
 # Disk Boot
 
-1. Once tape boot has completed successfully, boot from disk is possible:
+1. Once tape boot has completed successfully, disk is possible:
 
 ```
 sim> boot dpb0
