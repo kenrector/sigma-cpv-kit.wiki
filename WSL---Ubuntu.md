@@ -1,4 +1,4 @@
-This page will explain how to install and run Sigma CP-V on simh using [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)/Ubuntu.
+This page explains how to install and run Sigma CP-V on simh using [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)/Ubuntu.
 
 1. Build simh for sigma
 
@@ -73,8 +73,17 @@ ctrl-p
 
 5. Logon
 
-[Putty] is can be used as a telnet client for user logon. Connect to localhost port 4000. Do not connect to line 0. If connection is made to line 0, duplicate the connection to connect to a different line.
+[Putty](https://www.putty.org/) can be used as a telnet client for user logon. Connect to localhost port 4000. Do not connect to line 0. If connection is made to line 0, duplicate the connection to connect to a different line.
 
 Send break to get LOGON attention. Right-click | Special Command | Break
 
 Logon with :SYS,LBE
+
+6. Shutdown.
+
+It is best to properly shut down CP-V and exit simh properly to avoid system corruption. In the operators console (simh window):
+
+ctrl-p
+```
+!ZAP
+```
