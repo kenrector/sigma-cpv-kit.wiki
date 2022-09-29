@@ -1,5 +1,7 @@
 This page explains how to install and run Sigma CP-V on simh using [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)/Ubuntu.
 
+# Initial Build/Tape Boot
+
 1. Build simh for sigma
 
 ```
@@ -77,7 +79,11 @@ ctrl-p
 
 Send break to get LOGON attention. Right-click | Special Command | Break
 
+![image](https://user-images.githubusercontent.com/1509544/192918875-77a2e476-e6b2-4639-a4f5-7fc75bbfe733.png)
+
 Logon with :SYS,LBE
+
+![image](https://user-images.githubusercontent.com/1509544/192918971-a5478327-1326-4151-8bef-d47d99283f36.png)
 
 6. Shutdown.
 
@@ -87,3 +93,48 @@ ctrl-p
 ```
 !ZAP
 ```
+
+# Disk Boot
+
+1. Once tape boot has completed successfully, boot from disk is possible:
+
+```
+sim> boot dpb0
+
+DATE(//)=
+TIME(:)=
+DO YOU WANT DELTA (Y/N)N
+
+DATE(MM/DD/YY)=09/28/82
+
+TIME(HH:MM)=21:32
+
+DO YOU WANT HGP RECONSTRUCTION(Y/N)?N
+
+4: NUMBER OF USERS REDUCED TO 121
+                        !!BAD COC - MEA05
+
+                        !!BAD COC - MEA0D
+
+4:
+4: *** NOTHING PARTITIONED
+4:  1
+8:             GJOB 9DIAG,:SYS ERR
+6:             ONLINE =   0
+6:             BATCH  =   0
+6:             TUE, SEP 28,'82 C0F
+6:             GRANULES =  37128
+6:             SYMBIONT =  15390
+6:             ALDATA DA =XXXXXX
+6:             MEM SIZE  =  128K
+6:             UPTIME = 0:00:00:44
+```
+
+2. Enable user logon
+
+ctrl-p
+```
+!ON 107
+```
+
+3. Continue with logon as explained above.
