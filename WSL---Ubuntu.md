@@ -87,11 +87,21 @@ Logon with :SYS,LBE
 
 6. Shutdown.
 
-It is best to properly shut down CP-V and exit simh properly to avoid system corruption. In the operators console (simh window):
+It is best to shut down CP-V and exit simh properly to avoid system corruption. In the operators console (simh window):
 
 ctrl-p
 ```
 !ZAP
+
+C: UNABLE TO USE MASTER FILE FOR BILLING
+C: ERROR CODE = 03
+C: OFF 21:39
+
+               THAT'S ALL FOLKS!!!
+
+Simulation stopped, PC: 00008 (BDR,0 8)
+sim> exit
+Goodbye
 ```
 
 # Disk Boot
