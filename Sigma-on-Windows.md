@@ -1,4 +1,6 @@
-You can find precompiled simh binaries for Windows at [https://github.com/simh/Win32-Development-Binaries](https://github.com/simh/Win32-Development-Binaries).
+You can find precompiled simh binaries for Windows at [https://github.com/simh/Win32-Development-Binaries](https://github.com/simh/Win32-Development-Binaries). Download and unzip into a convenient directory, e.g. C:\Sigma
+
+# Initial Install/Tape Boot
 
 1. You will need a sigma.ini configuration file available [here](https://github.com/kenrector/sigma-cpv-kit/blob/main/sigma.ini). Copy sigma.ini into the same directory as sigma.exe
 
