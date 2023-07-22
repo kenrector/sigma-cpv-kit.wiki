@@ -85,7 +85,7 @@ $ telnet localhost 2021
 Send break to get LOGON attention:
 
 ```
-<ctrl-]>
+<ctrl>-]
 send break
 ```
 
