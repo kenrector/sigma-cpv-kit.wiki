@@ -76,7 +76,20 @@ ctrl-p
 
 5. Logon
 
-[Putty](https://www.putty.org/) can be used as a telnet client for user logon. Connect to localhost port 2021. Do not connect to line 0. If connection is made to line 0, duplicate the connection to connect to a different line.
+Telnet or Putty can be used as a terminal for user logon. To connect using telnet:
+
+```
+$ telnet localhost 2021
+```
+
+Send break to get LOGON attention:
+
+```
+<ctrl-]>
+send break
+```
+
+[Putty](https://www.putty.org/) can also be used as a telnet client for user logon. Connect to localhost port 2021. Do not connect to line 0. If connection is made to line 0, duplicate the connection to connect to a different line.
 
 Send break to get LOGON attention. Right-click | Special Command | Break
 
