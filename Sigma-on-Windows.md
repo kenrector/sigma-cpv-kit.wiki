@@ -2,7 +2,7 @@ You can find precompiled simh binaries for Windows at [https://github.com/simh/W
 
 # Initial Install/Tape Boot
 
-1. You will need a sigma.ini configuration file available [here](https://github.com/kenrector/sigma-cpv-kit/blob/main/sigma.ini). Copy sigma.ini into the same directory as sigma.exe
+1. You will need a sigma.ini configuration file available [here](https://github.com/kenrector/sigma-cpv-kit/blob/main/cpcp/sigma.ini). Copy sigma.ini into the same directory as sigma.exe
 
 2. Boot from tape
 
